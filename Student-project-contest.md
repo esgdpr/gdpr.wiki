@@ -21,4 +21,4 @@ The second approach was based on meta-model, which was derived from analysis of 
 [https://github.com/esgdpr/gdpr](https://github.com/esgdpr/gdpr)
 ## Poster (link)
 [Poster for project]
-(https://docs.google.com/presentation/d/1PMC_GS6zBUYHhwXv5VPAxoz3t4IRzh-31TzxW_amyb0/edit#slide=id.p) <br/>
+[(https://docs.google.com/presentation/d/1PMC_GS6zBUYHhwXv5VPAxoz3t4IRzh-31TzxW_amyb0/edit#slide=id.p) <br/>]
