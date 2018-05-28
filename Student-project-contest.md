@@ -1,4 +1,4 @@
-# Project
+# A Comparison of GDPR Compliance Evaluation Methods 
 ### Introduction
 This project provides a comparison of two different approaches of evaluating GDPR compliance.  A flight booking process is used as a case scenario and the compliance is evaluated.
 ### Expert’s opinion
