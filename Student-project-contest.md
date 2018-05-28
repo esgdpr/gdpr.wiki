@@ -19,6 +19,6 @@ The second approach was based on meta-model, which was derived from analysis of 
 [E. Sing: A Meta-Model Driven Method for Establishing Business Process Compliance to GDPR (Meta-model based method)](https://comserv.cs.ut.ee/home/files/sing_softwareengineering_2018_10.pdf?study=ATILoputoo&reference=9DF06178055B832A7E71C23151B07F3A9C4DDC72)
 ### Source code
 [https://github.com/esgdpr/gdpr](https://github.com/esgdpr/gdpr)
-## Poster (link)
+## Poster (links)
 [Poster for project]
 (https://docs.google.com/presentation/d/1PMC_GS6zBUYHhwXv5VPAxoz3t4IRzh-31TzxW_amyb0/edit#slide=id.p) <br/>
